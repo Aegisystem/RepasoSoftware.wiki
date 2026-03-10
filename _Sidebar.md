@@ -5,4 +5,4 @@
 ---
 ### Diagramas UML
 * [Diagrama Clases](Diagrama-Clases)
-* [Diagrama Secuancias](Diagrama-Secuencias)
+* [Diagrama Secuencias](Diagrama-Secuencias)
