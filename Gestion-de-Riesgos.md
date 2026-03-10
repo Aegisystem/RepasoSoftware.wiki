@@ -1,3 +1,5 @@
+Este formato no es camisa de fuerza, si quieren poner los planes de mitigación aparte, pueden hacerlo o de otra forma no hay lío
+
 ID | RIESGO | PROBABILIDAD | IMPACTO | NIVEL DE RIESGO | PLAN MITIGACIÓN
 -- | -- | -- | -- | -- | --
 R01 | Falta de disponibilidad del cliente | Medio | Alto | Alto | Definir calendario de reuniones desde el inicio.
