@@ -3,6 +3,7 @@
 [Listado de Historias](Listado-HU)
 
 ---
-### Diagramas UML
+### Diagramas
 * [Diagrama Clases](Diagrama-Clases)
 * [Diagrama Secuencias](Diagrama-Secuencias)
+* [User Flow](User-Flow)
