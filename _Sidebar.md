@@ -13,16 +13,6 @@
 * [MockUps](MockUps)
 
 ---
-### Estimación de Costos
-* [Estimación de Costos](Estimacion-de-Costos)
-
----
-
----
-### Gestión de Riesgos
-* [Gestión de Riesgos](Gestion-de-Riesgos)
-
----
 ### Herramientas que se utilizarán
 * [Herramientas](Herramientas)
 
